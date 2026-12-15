@@ -47,7 +47,6 @@ public class SecurityConfig {
                                 "/collaboration/ws",
                                 "/internal/collaboration/connections/check"
                         )
-//                        .requestMatchers("/collaboration/ws/**").permitAll()
                         .permitAll()
 
                         .anyRequest()
