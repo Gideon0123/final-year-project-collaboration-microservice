@@ -10,7 +10,9 @@ public record CollaborationRequestResponse(
 
         Long id,
         Long senderId,
+//        String senderName,
         Long receiverId,
+//        String receiverName,
         String message,
         CollaborationStatus status,
         LocalDateTime createdAt

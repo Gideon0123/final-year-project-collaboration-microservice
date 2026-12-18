@@ -101,13 +101,8 @@ public class CollaborationServiceImpl implements CollaborationService {
 //            );
 //        }
 
-        if (requestRepository.existsBySenderIdAndReceiverId(
-                senderId,
-                dto.receiverId()
-        )) {
-            throw new BadRequestException(
-                    "Request already exists"
-            );
+        if (requestRepository.existsBySenderIdAndReceiverId(senderId, dto.receiverId())) {
+            throw new BadRequestException("Request already exists");
         }
 
         boolean alreadyConnected = connectionRepository.connectionExists(
